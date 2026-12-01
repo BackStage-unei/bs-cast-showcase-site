@@ -513,6 +513,29 @@ window.SHOWCASE = {
       "accent_color": "#6378ee"
     },
     {
+      "cast_id": 682,
+      "name": "郵便めぇる!ﾏｯﾃﾏｽ!",
+      "name_reading": "",
+      "rank": "BRONZE",
+      "catch": "元気をお届けやぎの郵便屋さんっ！何気ない日常をめぇる一緒に！",
+      "intro": "初めまして！\nやぎの郵便屋さんっ郵便めぇるです！\n見つけてくれてありがとう！！\n疲れた日常にめぇると少しでも笑って過ごしませんか☺️\nお気軽にDMしてくれたら待機しちゃいますっ\n少しでもあなたに元気が届けられますように！📮🐐💌",
+      "x_url": "",
+      "portrait": "",
+      "portraits": [
+        "assets/682_KV01.webp",
+        "assets/682_KV02.webp"
+      ],
+      "icon": "",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "",
+      "birth_month": "",
+      "call_category": "フレンドリー",
+      "accent_color": "#ee9363"
+    },
+    {
       "cast_id": 392,
       "name": "こぐま もる",
       "name_reading": "コグマモル",
@@ -762,6 +785,63 @@ window.SHOWCASE = {
       "birth_month": "",
       "call_category": "フレンドリー",
       "accent_color": "#6368ee"
+    },
+    {
+      "cast_id": 514,
+      "name": "寝猫なな",
+      "name_reading": "Nenneco Nana",
+      "rank": "BRONZE",
+      "catch": "友達の距離感系VTuber。あなたの今日にちょっとだ私を。",
+      "intro": "ねぼっちゃ〜！！\n初めまして🌸\n寝猫なな(ねんねこ なな)です！\nお喋り、食べる事、ゲーム大好きな\n元介護福祉士のVTuberです🌸\n友達の距離感で友達の家に来た感覚でお話してくれたら嬉しいです✨️\nあなたの今日にちょっとだけ私を。\nいつでも待ってます🌸",
+      "x_url": "https://x.com/NenNeCo0430",
+      "portrait": "",
+      "portraits": [
+        "assets/514_KV01.webp"
+      ],
+      "icon": "assets/514_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "lit.link",
+          "url": "https://lit.link/NenNeConana"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/514&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "3月",
+      "call_category": "フレンドリー",
+      "accent_color": "#63e0ee"
+    },
+    {
+      "cast_id": 416,
+      "name": "にこ",
+      "name_reading": "ニコ",
+      "rank": "BRONZE",
+      "catch": "なまえはにこ。会えばわかる、にこにこの理由。",
+      "intro": "フレンドリータイプのキャスト。19時から21時ごろの、一日がひと段落する時間帯に待機しています。\nごはん後のひとときに気軽にどうぞ。",
+      "x_url": "",
+      "portrait": "",
+      "portraits": [
+        "assets/416_KV01.webp"
+      ],
+      "icon": "assets/416_icon.webp",
+      "tags": [
+        "雑談",
+        "はじめてさん歓迎"
+      ],
+      "specs": [
+        {
+          "label": "活動時間帯",
+          "value": "夜 19:00〜21:00 中心"
+        }
+      ],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/416&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "2月",
+      "call_category": "フレンドリー",
+      "accent_color": "#eedd63"
     },
     {
       "cast_id": 391,
