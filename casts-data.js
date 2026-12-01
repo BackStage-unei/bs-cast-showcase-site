@@ -651,6 +651,7 @@ window.SHOWCASE = {
       "x_url": "https://x.com/keidairika",
       "portrait": "",
       "portraits": [
+        "assets/414_KV02.webp",
         "assets/414_KV01.webp"
       ],
       "icon": "assets/414_icon.webp",
@@ -670,7 +671,7 @@ window.SHOWCASE = {
       "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/414&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
       "birth_month": "11月",
       "call_category": "フレンドリー",
-      "accent_color": "#63bbee"
+      "accent_color": "#ee9363"
     },
     {
       "cast_id": 154,
