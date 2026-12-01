@@ -525,7 +525,7 @@ window.SHOWCASE = {
         "assets/682_KV01.webp",
         "assets/682_KV02.webp"
       ],
-      "icon": "",
+      "icon": "assets/682_icon.webp",
       "tags": [],
       "specs": [],
       "youtube_id": "",
