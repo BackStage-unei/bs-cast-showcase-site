@@ -471,7 +471,7 @@ window.SHOWCASE = {
       "portraits": [
         "assets/782_KV01.webp"
       ],
-      "icon": "",
+      "icon": "assets/782_icon.webp",
       "tags": [],
       "specs": [],
       "youtube_id": "",
