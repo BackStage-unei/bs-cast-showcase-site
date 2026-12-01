@@ -460,6 +460,28 @@ window.SHOWCASE = {
       "accent_color": ""
     },
     {
+      "cast_id": 782,
+      "name": "山田　何某",
+      "name_reading": "",
+      "rank": "BRONZE",
+      "catch": "",
+      "intro": "",
+      "x_url": "",
+      "portrait": "",
+      "portraits": [
+        "assets/782_KV01.webp"
+      ],
+      "icon": "",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "",
+      "birth_month": "",
+      "call_category": "",
+      "accent_color": ""
+    },
+    {
       "cast_id": 565,
       "name": "旅乃とき",
       "name_reading": "Tabino Toki",
