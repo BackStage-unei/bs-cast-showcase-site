@@ -245,8 +245,8 @@ window.SHOWCASE = {
     },
     {
       "cast_id": 403,
-      "name": "千里香(せんり-こう)",
-      "name_reading": "",
+      "name": "千里香",
+      "name_reading": "センリコウ",
       "rank": "BRONZE",
       "catch": "穏やかな声に包まれて、今夜はゆっくり休みませんか。",
       "intro": "穏やかにお話をするのが好きな千里香(せんり-こう)と申します💐\n性別は曖昧な身ゆえ、親しみやすく「香くん」と呼んで、あなたの今日を少しだけ預けてはいただけませんか？\nあなたのお話を聞くのが好きな、少しお休みしたい方の為の微睡みの案内人、になれたらと思っております🌙\n日常の他愛ないお話をしたり、美味しい飲み物やご飯のお話をしたり、アニメのお話や、好きなお話の共有、悩みがある、落ち着きたい時、眠れない、寂しい夜に誰かと一緒にいたい時などのお話し相手に是非✨\nあなたと、ご縁がありますように🍀",
@@ -387,6 +387,33 @@ window.SHOWCASE = {
       "accent_color": ""
     },
     {
+      "cast_id": 700,
+      "name": "anna🍒⋆꙳",
+      "name_reading": "anna",
+      "rank": "BRONZE",
+      "catch": "ふんわり癒やし系、ときどき小悪魔♡",
+      "intro": "笑い上戸で、おしゃべりが大好きなanna🍒です♡\n\n「今日ね、こんなことがあって」って話し始めたアナタが、いつの間にか笑ってる。\nそんな時間が、anna🍒は大好きです。\n\n初めましてのアナタには、まず今日どんな一日だったか聞かせてほしいな。\nまた来てくれたアナタには……前に話してたあの話、続きが気になってたよ♡",
+      "x_url": "https://x.com/R2q51w0K",
+      "portrait": "",
+      "portraits": [
+        "assets/700_KV01.webp"
+      ],
+      "icon": "assets/700_icon.webp",
+      "tags": [
+        "癒し系",
+        "小悪魔",
+        "笑い上戸",
+        "雑談"
+      ],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/700&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "12月",
+      "call_category": "ドリーマー",
+      "accent_color": ""
+    },
+    {
       "cast_id": 319,
       "name": "魔法少女ぴょん",
       "name_reading": "マホウショウジョピョン",
@@ -432,6 +459,33 @@ window.SHOWCASE = {
       "accent_color": "#6375ee"
     },
     {
+      "cast_id": 757,
+      "name": "天笠 澪",
+      "name_reading": "Amagasa Mio",
+      "rank": "BRONZE",
+      "catch": "明るい癒し系。いつもあなたの中にいるよ",
+      "intro": "あなたの心を晴らす雨の日担当、天笠 澪です！\n日常会話から趣味のお話まで幅広くお話しましょう(*^^*)\n好きな事は音楽鑑賞、映画鑑賞\nあなたとのお話沢山聞かせて！私がリードします☆\n素敵な一時を一緒に…♡♡",
+      "x_url": "https://x.com/Mio_Amagasa",
+      "portrait": "",
+      "portraits": [
+        "assets/757_KV01.webp"
+      ],
+      "icon": "assets/757_icon.webp",
+      "tags": [
+        "癒し系",
+        "音楽",
+        "映画",
+        "雑談"
+      ],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/757&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "7月",
+      "call_category": "",
+      "accent_color": "#63aaee"
+    },
+    {
       "cast_id": 188,
       "name": "真白ひなた",
       "name_reading": "マシロヒナタ",
@@ -463,6 +517,42 @@ window.SHOWCASE = {
       "birth_month": "12月",
       "call_category": "フレンドリー",
       "accent_color": "#ee9963"
+    },
+    {
+      "cast_id": 639,
+      "name": "迷鏡 すやぁ",
+      "name_reading": "Meikyou Suyaa",
+      "rank": "BRONZE",
+      "catch": "よく笑います！日常のお話、一緒に笑顔で楽しみましょう！",
+      "intro": "お布団に生息しています！\nめいきょう　すやぁと申します！\nお布団って居心地いいですよね、そんな存在になりたい！お布団にあこがれてる人です😊\n\n今日はこんなことあった！とか、この前おいしいお菓子見つけた！とか、マイブームはアイス！とか\nそんな日常にあふれた、日常に溶け込むお話が多いです😊\n楽しいことや嬉しいことは２倍に！\n悲しいことや寂しさは半分に！\nお話しすることで少しでも笑顔に、話せてよかった、声が聞けて良かったと思ってもらえるような時間にしたいと思ってます💓\nその他ゲームとか音楽とかお菓子とか！好きなこともお話しましょうね♪\n好奇心旺盛なのでおすすめください！",
+      "x_url": "https://x.com/Meikyo_Suyaa",
+      "portrait": "",
+      "portraits": [
+        "assets/639_KV01.webp"
+      ],
+      "icon": "assets/639_icon.webp",
+      "tags": [
+        "癒し",
+        "雑談",
+        "はじめてさん歓迎",
+        "お布団"
+      ],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "lit.link",
+          "url": "https://lit.link/Meikyou_suyaa"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/channel/UCsKZNo7GYspp8YAfbGh85FQ"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/639&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "11月",
+      "call_category": "フレンドリー",
+      "accent_color": "#638dee"
     },
     {
       "cast_id": 154,
@@ -635,6 +725,33 @@ window.SHOWCASE = {
       "birth_month": "10月",
       "call_category": "ドリーマー",
       "accent_color": ""
+    },
+    {
+      "cast_id": 673,
+      "name": "やっこ",
+      "name_reading": "yakko",
+      "rank": "BRONZE",
+      "catch": "あなたを笑顔にしたいわんぱく元気印🥟",
+      "intro": "はじめまして☺︎\nあなたを元気にする大ゲラ音量注意⚠️にくまん🥟📛やっこです∩^ω^∩\nホラーミステリー映画漫画ゲームアニメなんでもござれ🙌一緒に楽しい時間を過ごしましょう🎶",
+      "x_url": "https://x.com/nikumanplpl",
+      "portrait": "",
+      "portraits": [
+        "assets/673_KV01.webp"
+      ],
+      "icon": "assets/673_icon.webp",
+      "tags": [
+        "元気印",
+        "大ゲラ",
+        "ホラー・ミステリー",
+        "ゲーム"
+      ],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/673&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "1月",
+      "call_category": "フレンドリー",
+      "accent_color": "#ee8a63"
     },
     {
       "cast_id": 456,

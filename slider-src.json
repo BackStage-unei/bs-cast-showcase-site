@@ -71,6 +71,13 @@
    "cx": 404,
    "src": "assets/591_slidesrc.webp"
   },
+  "700": {
+   "source": "KV01",
+   "w": 879,
+   "h": 1829,
+   "cx": 435,
+   "src": "assets/700_slidesrc.webp"
+  },
   "319": {
    "source": "KV05",
    "w": 3607,
@@ -78,12 +85,26 @@
    "cx": 1785,
    "src": "assets/319_slidesrc.webp"
   },
+  "757": {
+   "source": "KV01",
+   "w": 443,
+   "h": 1822,
+   "cx": 199,
+   "src": "assets/757_slidesrc.webp"
+  },
   "188": {
    "source": "KV01",
    "w": 2862,
    "h": 2878,
    "cx": 1298,
    "src": "assets/188_slidesrc.webp"
+  },
+  "639": {
+   "source": "KV01",
+   "w": 2006,
+   "h": 3399,
+   "cx": 1023,
+   "src": "assets/639_slidesrc.webp"
   },
   "154": {
    "source": "KV01",
@@ -119,6 +140,13 @@
    "h": 2773,
    "cx": 452,
    "src": "assets/533_slidesrc.webp"
+  },
+  "673": {
+   "source": "KV01",
+   "w": 455,
+   "h": 1040,
+   "cx": 220,
+   "src": "assets/673_slidesrc.webp"
   },
   "456": {
    "source": "KV01",
