@@ -66,7 +66,8 @@ window.SHOWCASE = {
         "assets/241_KV04.webp",
         "assets/241_KV05.webp",
         "assets/241_KV03.webp",
-        "assets/241_KV07.webp"
+        "assets/241_KV07.webp",
+        "assets/241_KV10.webp"
       ],
       "icon": "assets/241_icon.webp",
       "tags": [
