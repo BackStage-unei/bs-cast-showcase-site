@@ -3,7 +3,7 @@
  * 元データ: data/casts.json（管理画面 or bs-data 承認ランクの自動同期で更新）
  */
 window.SHOWCASE = {
-  "rank_month": "2026-12",
+  "rank_month": "2027-01",
   "casts": [
     {
       "cast_id": 172,
@@ -98,56 +98,6 @@ window.SHOWCASE = {
       "accent_color": "#ee6377"
     },
     {
-      "cast_id": 296,
-      "name": "宇田わん",
-      "name_reading": "ウタワン",
-      "rank": "SILVER",
-      "catch": "どたばた元気なスーパーバーチャルわんこ🐾",
-      "intro": "ふんわりピンクのどたばたわんこVTuber、宇田わんです！！\n「生涯VTuber」を掲げ、YouTubeで配信しながらBackStageでも活動しています(Ｕ 'ᴗ' Ｕ)\nBackStageでは、日常のお話多めでみんなのことを教えてもらってます📞\nあなたもぜひお話しにきてねーーっ！！",
-      "x_url": "https://x.com/uta_wanUo_oU",
-      "portrait": "",
-      "portraits": [
-        "assets/296_KV02.webp",
-        "assets/296_KV01.webp"
-      ],
-      "icon": "assets/296_icon.webp",
-      "tags": [
-        "わんこ",
-        "ゲーム",
-        "食いしんぼう",
-        "深夜組"
-      ],
-      "specs": [
-        {
-          "label": "好きなもの",
-          "value": "食べること・ゲーム・ピンク"
-        },
-        {
-          "label": "誕生日",
-          "value": "11月11日"
-        },
-        {
-          "label": "活動時間帯",
-          "value": "夜 23:00〜1:00 中心"
-        }
-      ],
-      "youtube_id": "ig4cO9W692M",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/channel/UCp45rWiRwgYZJUR4bQO-Xgw"
-        },
-        {
-          "label": "lit.link",
-          "url": "https://lit.link/utawan"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/296&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "11月",
-      "call_category": "ドリーマー",
-      "accent_color": ""
-    },
-    {
       "cast_id": 236,
       "name": "超絶はおちー",
       "name_reading": "チョウゼツハオチー",
@@ -198,6 +148,56 @@ window.SHOWCASE = {
       "accent_color": "#ee6e63"
     },
     {
+      "cast_id": 296,
+      "name": "宇田わん",
+      "name_reading": "ウタワン",
+      "rank": "SILVER",
+      "catch": "どたばた元気なスーパーバーチャルわんこ🐾",
+      "intro": "ふんわりピンクのどたばたわんこVTuber、宇田わんです！！\n「生涯VTuber」を掲げ、YouTubeで配信しながらBackStageでも活動しています(Ｕ 'ᴗ' Ｕ)\nBackStageでは、日常のお話多めでみんなのことを教えてもらってます📞\nあなたもぜひお話しにきてねーーっ！！",
+      "x_url": "https://x.com/uta_wanUo_oU",
+      "portrait": "",
+      "portraits": [
+        "assets/296_KV02.webp",
+        "assets/296_KV01.webp"
+      ],
+      "icon": "assets/296_icon.webp",
+      "tags": [
+        "わんこ",
+        "ゲーム",
+        "食いしんぼう",
+        "深夜組"
+      ],
+      "specs": [
+        {
+          "label": "好きなもの",
+          "value": "食べること・ゲーム・ピンク"
+        },
+        {
+          "label": "誕生日",
+          "value": "11月11日"
+        },
+        {
+          "label": "活動時間帯",
+          "value": "夜 23:00〜1:00 中心"
+        }
+      ],
+      "youtube_id": "ig4cO9W692M",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCp45rWiRwgYZJUR4bQO-Xgw"
+        },
+        {
+          "label": "lit.link",
+          "url": "https://lit.link/utawan"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/296&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "11月",
+      "call_category": "ドリーマー",
+      "accent_color": ""
+    },
+    {
       "cast_id": 529,
       "name": "赤絲 こゆび",
       "name_reading": "Akaito Koyubi",
@@ -244,6 +244,57 @@ window.SHOWCASE = {
       "accent_color": "#ee6383"
     },
     {
+      "cast_id": 403,
+      "name": "千里香(せんり-こう)",
+      "name_reading": "",
+      "rank": "BRONZE",
+      "catch": "穏やかな声に包まれて、今夜はゆっくり休みませんか。",
+      "intro": "穏やかにお話をするのが好きな千里香(せんり-こう)と申します💐\n性別は曖昧な身ゆえ、親しみやすく「香くん」と呼んで、あなたの今日を少しだけ預けてはいただけませんか？\nあなたのお話を聞くのが好きな、少しお休みしたい方の為の微睡みの案内人、になれたらと思っております🌙\n日常の他愛ないお話をしたり、美味しい飲み物やご飯のお話をしたり、アニメのお話や、好きなお話の共有、悩みがある、落ち着きたい時、眠れない、寂しい夜に誰かと一緒にいたい時などのお話し相手に是非✨\nあなたと、ご縁がありますように🍀",
+      "x_url": "https://x.com/senri_kou_0316",
+      "portrait": "",
+      "portraits": [
+        "assets/403_KV01.webp",
+        "assets/403_KV02.webp",
+        "assets/403_KV03.webp"
+      ],
+      "icon": "assets/403_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "lit.link",
+          "url": "https://lit.link/senri_kou_0316"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/403&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "3月",
+      "call_category": "フレンドリー",
+      "accent_color": ""
+    },
+    {
+      "cast_id": 782,
+      "name": "山田　何某",
+      "name_reading": "",
+      "rank": "BRONZE",
+      "catch": "",
+      "intro": "",
+      "x_url": "",
+      "portrait": "",
+      "portraits": [
+        "assets/782_KV01.webp"
+      ],
+      "icon": "assets/782_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "",
+      "birth_month": "",
+      "call_category": "",
+      "accent_color": ""
+    },
+    {
       "cast_id": 313,
       "name": "黒柴えいら",
       "name_reading": "クロシバエイラ",
@@ -286,79 +337,54 @@ window.SHOWCASE = {
       "accent_color": "#63bfee"
     },
     {
-      "cast_id": 403,
-      "name": "千里香(せんり-こう)",
-      "name_reading": "",
+      "cast_id": 682,
+      "name": "郵便めぇる",
+      "name_reading": "YuubinMeeru",
       "rank": "BRONZE",
-      "catch": "穏やかな声に包まれて、今夜はゆっくり休みませんか。",
-      "intro": "穏やかにお話をするのが好きな千里香(せんり-こう)と申します💐\n性別は曖昧な身ゆえ、親しみやすく「香くん」と呼んで、あなたの今日を少しだけ預けてはいただけませんか？\nあなたのお話を聞くのが好きな、少しお休みしたい方の為の微睡みの案内人、になれたらと思っております🌙\n日常の他愛ないお話をしたり、美味しい飲み物やご飯のお話をしたり、アニメのお話や、好きなお話の共有、悩みがある、落ち着きたい時、眠れない、寂しい夜に誰かと一緒にいたい時などのお話し相手に是非✨\nあなたと、ご縁がありますように🍀",
-      "x_url": "https://x.com/senri_kou_0316",
+      "catch": "元気をお届けやぎの郵便屋さんっ！何気ない日常をめぇる一緒に！",
+      "intro": "初めまして！\nやぎの郵便屋さんっ郵便めぇるです！\n見つけてくれてありがとう！！\n疲れた日常にめぇると少しでも笑って過ごしませんか☺️\nお気軽にDMしてくれたら待機しちゃいますっ\n少しでもあなたに元気が届けられますように！📮🐐💌",
+      "x_url": "",
       "portrait": "",
       "portraits": [
-        "assets/403_KV01.webp",
-        "assets/403_KV02.webp",
-        "assets/403_KV03.webp"
+        "assets/682_KV01.webp",
+        "assets/682_KV02.webp"
       ],
-      "icon": "assets/403_icon.webp",
+      "icon": "assets/682_icon.webp",
       "tags": [],
       "specs": [],
       "youtube_id": "",
-      "links": [
-        {
-          "label": "lit.link",
-          "url": "https://lit.link/senri_kou_0316"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/403&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "3月",
+      "links": [],
+      "profile_url": "",
+      "birth_month": "",
       "call_category": "フレンドリー",
-      "accent_color": ""
+      "accent_color": "#ee9363"
     },
     {
-      "cast_id": 388,
-      "name": "夢野 てう",
-      "name_reading": "Yumeno Teu",
+      "cast_id": 591,
+      "name": "雪織みみ",
+      "name_reading": "Yukiori Mimi",
       "rank": "BRONZE",
-      "catch": "存外ゲラな人外。超好奇心旺盛な浮遊霊。",
-      "intro": "「存外ゲラな人外」についてはゲラってことを知ってもらいつつ韻を踏みたかっただけで特に意味はありません。なのでこの文章に含まれる情報量としては「ゲラです」っていう4文字と変わりません。薄味ですね。\nボケの解説って結構スベるらしいですね。私は今スベっていますか？\nこんな感じのテンション感で話します。\nここには最大200字書けるらしいです。残り18文字で私の長所を伝えます。好奇心旺盛で大抵の話題を楽しめます。",
-      "x_url": "https://x.com/yumeno_teu",
+      "catch": "あなた様が安心できる、ふんわり優しいお時間を作りたいです🤍",
+      "intro": "初めまして、雪織みみと申します🤍💐\n\nこちらをご覧になって頂き、誠にありがとうございます💝✨\n\n最初はちょっぴり緊張してしまうかもしれませんが、あなた様とゆっくり仲良く出来たら嬉しいです🌷🤍\n\n実は華道をしておりますので、かたいと言われがちなのですが、仲良くなっていくにつれて、柔らかくなれると思っております💐💕\n\n趣味や日常の事などを教えあいっこして、楽しく穏やかなお時間を一緒に楽しみましょう🎀💕\n\nあなた様が、ゆったり心地よいお時間を過ごせますように🤍",
+      "x_url": "https://x.com/yukiori_mimi",
       "portrait": "",
       "portraits": [
-        "assets/388_KV01.webp",
-        "assets/388_KV02.webp"
+        "assets/591_KV01.webp"
       ],
-      "icon": "assets/388_icon.webp",
+      "icon": "assets/591_icon.webp",
       "tags": [
-        "歌",
-        "VSinger",
-        "オリジナル曲",
-        "夜型"
+        "癒し",
+        "聞き上手",
+        "初心者歓迎",
+        "華道"
       ],
-      "specs": [
-        {
-          "label": "好きなもの",
-          "value": "歌"
-        },
-        {
-          "label": "活動時間帯",
-          "value": "夜 20:00〜0:00 中心"
-        }
-      ],
-      "youtube_id": "_-Ib_lpxIts",
-      "links": [
-        {
-          "label": "存えている。窓辺の、　　夢野てう song 02",
-          "url": "https://www.youtube.com/watch?v=_CVsshzD-ls"
-        },
-        {
-          "label": "春の最果て　夢野てう Original song 01",
-          "url": "https://www.youtube.com/watch?v=3fWirYWVx1s"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/388&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "8月",
-      "call_category": "ドリーマー",
-      "accent_color": "#6397ee"
+      "specs": [],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/591&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "4月",
+      "call_category": "フレンドリー",
+      "accent_color": ""
     },
     {
       "cast_id": 319,
@@ -406,177 +432,6 @@ window.SHOWCASE = {
       "accent_color": "#6375ee"
     },
     {
-      "cast_id": 533,
-      "name": "白猫にゃる",
-      "name_reading": "shiraneko nyaru",
-      "rank": "BRONZE",
-      "catch": "今日もお疲れ様〜。まったり雑談しよ〜",
-      "intro": "白猫にゃる(しらねこ )です🐈🤍\n\nまったり雑談したり、通話しながらゲームしてます✨️\n🩵好き:ゲーム全般、ツムツム、たまごっち、食べること、ちいかわ(うさぎ、くりまんじゅう推し)、ポムポムプリン、Ado、オーイシマサヨシ、福山雅治、加藤純一、はりーシ、お花\n🩵game:VALORANT.APEX.DbD.スプラトゥーン.マイクラ統合版.ディンカム.などなど。他にも沢山あります",
-      "x_url": "https://x.com/shiraneko_nyaru",
-      "portrait": "",
-      "portraits": [
-        "assets/533_KV01.webp"
-      ],
-      "icon": "assets/533_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/channel/UCuRJLGtu1inmeNcUlTC5hsg"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/533&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "10月",
-      "call_category": "ドリーマー",
-      "accent_color": ""
-    },
-    {
-      "cast_id": 591,
-      "name": "雪織みみ",
-      "name_reading": "Yukiori Mimi",
-      "rank": "BRONZE",
-      "catch": "あなた様が安心できる、ふんわり優しいお時間を作りたいです🤍",
-      "intro": "初めまして、雪織みみと申します🤍💐\n\nこちらをご覧になって頂き、誠にありがとうございます💝✨\n\n最初はちょっぴり緊張してしまうかもしれませんが、あなた様とゆっくり仲良く出来たら嬉しいです🌷🤍\n\n実は華道をしておりますので、かたいと言われがちなのですが、仲良くなっていくにつれて、柔らかくなれると思っております💐💕\n\n趣味や日常の事などを教えあいっこして、楽しく穏やかなお時間を一緒に楽しみましょう🎀💕\n\nあなた様が、ゆったり心地よいお時間を過ごせますように🤍",
-      "x_url": "https://x.com/yukiori_mimi",
-      "portrait": "",
-      "portraits": [
-        "assets/591_KV01.webp"
-      ],
-      "icon": "assets/591_icon.webp",
-      "tags": [
-        "癒し",
-        "聞き上手",
-        "初心者歓迎",
-        "華道"
-      ],
-      "specs": [],
-      "youtube_id": "",
-      "links": [],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/591&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "4月",
-      "call_category": "フレンドリー",
-      "accent_color": ""
-    },
-    {
-      "cast_id": 782,
-      "name": "山田　何某",
-      "name_reading": "",
-      "rank": "BRONZE",
-      "catch": "",
-      "intro": "",
-      "x_url": "",
-      "portrait": "",
-      "portraits": [
-        "assets/782_KV01.webp"
-      ],
-      "icon": "assets/782_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [],
-      "profile_url": "",
-      "birth_month": "",
-      "call_category": "",
-      "accent_color": ""
-    },
-    {
-      "cast_id": 565,
-      "name": "旅乃とき",
-      "name_reading": "Tabino Toki",
-      "rank": "BRONZE",
-      "catch": "疲れたの？まあ一息ついていってよ",
-      "intro": "初めまして、人と人との縁を繋ぐ旅人系VTuberの旅乃ときです！\n\n趣味は刀剣鑑賞と博物館巡り、TRPG(CoCメイン)です。\nアニメを観たり、ゲームしたりも好きなので、貴方のオススメを教えてくださいね！\nまた、色々相談にも乗れたりするので困った事があったり顔見知りには言えない……！と言った悩みも、ここで出しても大丈夫です。\n話を聞く事も、一緒に考える事も出来ます、安心してくださいね。",
-      "x_url": "https://x.com/tabino060571",
-      "portrait": "",
-      "portraits": [
-        "assets/565_KV01.webp"
-      ],
-      "icon": "assets/565_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "VbYJH9a7HqA",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@tabino_toki"
-        },
-        {
-          "label": "lit.link",
-          "url": "https://lit.link/tabinotoki06057"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/565&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "1月",
-      "call_category": "フレンドリー",
-      "accent_color": "#6378ee"
-    },
-    {
-      "cast_id": 682,
-      "name": "郵便めぇる",
-      "name_reading": "YuubinMeeru",
-      "rank": "BRONZE",
-      "catch": "元気をお届けやぎの郵便屋さんっ！何気ない日常をめぇる一緒に！",
-      "intro": "初めまして！\nやぎの郵便屋さんっ郵便めぇるです！\n見つけてくれてありがとう！！\n疲れた日常にめぇると少しでも笑って過ごしませんか☺️\nお気軽にDMしてくれたら待機しちゃいますっ\n少しでもあなたに元気が届けられますように！📮🐐💌",
-      "x_url": "",
-      "portrait": "",
-      "portraits": [
-        "assets/682_KV01.webp",
-        "assets/682_KV02.webp"
-      ],
-      "icon": "assets/682_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [],
-      "profile_url": "",
-      "birth_month": "",
-      "call_category": "フレンドリー",
-      "accent_color": "#ee9363"
-    },
-    {
-      "cast_id": 392,
-      "name": "こぐま もる",
-      "name_reading": "コグマモル",
-      "rank": "BRONZE",
-      "catch": "ふわっとクセになる声で、ゆるっとお話ししよ？",
-      "intro": "魔界からやってきた悪魔\nこぐまもる🧸です！\n\n「何を話そう…」って考えなくても、初めてでも大丈夫！\n\nのんびりおしゃべりしながら\nあなたのことをもっと教えてほしいです✨\n\n「ふわっとクセになる声」で、\n気づけばもっと話したくなるような\n悪魔の魔法をかけますねっ！🖤\n初めましても大歓迎！気軽に会いにきてね〜！",
-      "x_url": "https://x.com/KUMANO_moru",
-      "portrait": "",
-      "portraits": [
-        "assets/392_KV01.webp",
-        "assets/392_KV02.webp"
-      ],
-      "icon": "assets/392_icon.webp",
-      "tags": [
-        "くま",
-        "ゲーム",
-        "ゆるふわ",
-        "夜型"
-      ],
-      "specs": [],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@KUMANOMORUchan"
-        },
-        {
-          "label": "TikTok",
-          "url": "https://www.tiktok.com/@kumadamono"
-        },
-        {
-          "label": "lit.link",
-          "url": "https://lit.link/morukogumamoru"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/392&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "",
-      "call_category": "ドリーマー",
-      "accent_color": "#ee6397"
-    },
-    {
       "cast_id": 188,
       "name": "真白ひなた",
       "name_reading": "マシロヒナタ",
@@ -608,70 +463,6 @@ window.SHOWCASE = {
       "birth_month": "12月",
       "call_category": "フレンドリー",
       "accent_color": "#ee9963"
-    },
-    {
-      "cast_id": 616,
-      "name": "微々",
-      "name_reading": "vivi",
-      "rank": "BRONZE",
-      "catch": "今日の終わりに、優しさに包まれてみませんか",
-      "intro": "今日あった出来事、最近気になる人のこと、愚痴でも何でもまるっと受けとめます。\nほっと落ち着きたいあなたへ、優しい時間をお届けします！",
-      "x_url": "https://x.com/bibikoooooooooo",
-      "portrait": "",
-      "portraits": [
-        "assets/616_KV02.webp",
-        "assets/616_KV01.webp"
-      ],
-      "icon": "assets/616_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@bibikoooooooooo"
-        },
-        {
-          "label": "プロフィール",
-          "url": "https://piku.page/@vivi"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/616&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "5月",
-      "call_category": "フレンドリー",
-      "accent_color": "#638eee"
-    },
-    {
-      "cast_id": 414,
-      "name": "境内リカ",
-      "name_reading": "Keidai Rika",
-      "rank": "BRONZE",
-      "catch": "夜23時、ゆらゆらおしゃべりに浸る時間。",
-      "intro": "フレンドリータイプの聞き上手キャスト。深夜23時からの落ち着いた時間帯を中心に待機しています。\n一日の締めくくりの雑談相手にどうぞ。",
-      "x_url": "https://x.com/keidairika",
-      "portrait": "",
-      "portraits": [
-        "assets/414_KV02.webp",
-        "assets/414_KV01.webp"
-      ],
-      "icon": "assets/414_icon.webp",
-      "tags": [
-        "雑談",
-        "深夜組",
-        "はじめてさん歓迎"
-      ],
-      "specs": [
-        {
-          "label": "活動時間帯",
-          "value": "夜 23:00〜1:00 中心"
-        }
-      ],
-      "youtube_id": "",
-      "links": [],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/414&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "11月",
-      "call_category": "フレンドリー",
-      "accent_color": "#ee9363"
     },
     {
       "cast_id": 154,
@@ -720,207 +511,36 @@ window.SHOWCASE = {
       "accent_color": "#9a63ee"
     },
     {
-      "cast_id": 456,
-      "name": "目黒れる",
-      "name_reading": "Meguro Reru",
+      "cast_id": 414,
+      "name": "境内リカ",
+      "name_reading": "Keidai Rika",
       "rank": "BRONZE",
-      "catch": "あなたの隣のやべーやつ",
-      "intro": "はじめまして！目黒れるです！車バイクが好きです！よろしくね！",
-      "x_url": "https://x.com/MEGURO_729",
+      "catch": "夜23時、ゆらゆらおしゃべりに浸る時間。",
+      "intro": "フレンドリータイプの聞き上手キャスト。深夜23時からの落ち着いた時間帯を中心に待機しています。\n一日の締めくくりの雑談相手にどうぞ。",
+      "x_url": "https://x.com/keidairika",
       "portrait": "",
       "portraits": [
-        "assets/456_KV01.webp"
+        "assets/414_KV02.webp",
+        "assets/414_KV01.webp"
       ],
-      "icon": "assets/456_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "note",
-          "url": "https://note.com/reru_meguro729/n/n11fc101bcca2?sub_rt=share_pw"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/456&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "12月",
-      "call_category": "フレンドリー",
-      "accent_color": ""
-    },
-    {
-      "cast_id": 232,
-      "name": "水戸わかな",
-      "name_reading": "ミトワカナ",
-      "rank": "BRONZE",
-      "catch": "挨拶は元気よく！あなたの日常や楽しかったこと教えてください。",
-      "intro": "１対１で会話することに慣れるためにBackStageのキャストになりました！\n納豆系Vtuberの水戸わかなです。\n普段はYoutubeで配信をしています。\nゲームが好きです。あなたの趣味はなんですか？",
-      "x_url": "https://x.com/mitowakana",
-      "portrait": "",
-      "portraits": [
-        "assets/232_KV01.webp"
-      ],
-      "icon": "assets/232_icon.webp",
-      "tags": [
-        "納豆",
-        "ガンダム",
-        "ほぼ毎日配信",
-        "雑談"
-      ],
-      "specs": [
-        {
-          "label": "好きなもの",
-          "value": "納豆・ガンダム"
-        },
-        {
-          "label": "活動時間帯",
-          "value": "夜 22:00〜0:00 中心"
-        }
-      ],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@mitowakana"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/232&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "",
-      "call_category": "フレンドリー",
-      "accent_color": "#6368ee"
-    },
-    {
-      "cast_id": 514,
-      "name": "寝猫なな",
-      "name_reading": "Nenneco Nana",
-      "rank": "BRONZE",
-      "catch": "友達の距離感系VTuber。あなたの今日にちょっとだ私を。",
-      "intro": "ねぼっちゃ〜！！\n初めまして🌸\n寝猫なな(ねんねこ なな)です！\nお喋り、食べる事、ゲーム大好きな\n元介護福祉士のVTuberです🌸\n友達の距離感で友達の家に来た感覚でお話してくれたら嬉しいです✨️\nあなたの今日にちょっとだけ私を。\nいつでも待ってます🌸",
-      "x_url": "https://x.com/NenNeCo0430",
-      "portrait": "",
-      "portraits": [
-        "assets/514_KV01.webp"
-      ],
-      "icon": "assets/514_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "",
-      "links": [
-        {
-          "label": "lit.link",
-          "url": "https://lit.link/NenNeConana"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/514&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "3月",
-      "call_category": "フレンドリー",
-      "accent_color": "#63e0ee"
-    },
-    {
-      "cast_id": 416,
-      "name": "にこ",
-      "name_reading": "ニコ",
-      "rank": "BRONZE",
-      "catch": "なまえはにこ。会えばわかる、にこにこの理由。",
-      "intro": "フレンドリータイプのキャスト。19時から21時ごろの、一日がひと段落する時間帯に待機しています。\nごはん後のひとときに気軽にどうぞ。",
-      "x_url": "",
-      "portrait": "",
-      "portraits": [
-        "assets/416_KV01.webp"
-      ],
-      "icon": "assets/416_icon.webp",
+      "icon": "assets/414_icon.webp",
       "tags": [
         "雑談",
+        "深夜組",
         "はじめてさん歓迎"
       ],
       "specs": [
         {
           "label": "活動時間帯",
-          "value": "夜 19:00〜21:00 中心"
+          "value": "夜 23:00〜1:00 中心"
         }
       ],
       "youtube_id": "",
       "links": [],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/416&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "2月",
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/414&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "11月",
       "call_category": "フレンドリー",
-      "accent_color": "#eedd63"
-    },
-    {
-      "cast_id": 391,
-      "name": "小向なのか",
-      "name_reading": "コムカイナノカ",
-      "rank": "BRONZE",
-      "catch": "なんでもできるすーぱーかっこいい大人を目指して活動中！",
-      "intro": "活動5年目、なんでもできるすーぱーかっこいい大人を目指して活動中の小向なのかです！\n古のボカロオタクなのでボカロの話できます！\n雑談はもちろん、占いや相談事(進路や恋愛)もよく受けております！\n30分間一人で喋るみたいなことも可能です！",
-      "x_url": "https://x.com/komukai_nanoka",
-      "portrait": "",
-      "portraits": [
-        "assets/391_KV01.webp",
-        "assets/391_KV02.webp"
-      ],
-      "icon": "assets/391_icon.webp",
-      "tags": [
-        "雑談",
-        "歌",
-        "ラジオ",
-        "深夜組"
-      ],
-      "specs": [
-        {
-          "label": "好きなもの",
-          "value": "歌・おしゃべり"
-        },
-        {
-          "label": "活動時間帯",
-          "value": "夜 23:00〜1:00 中心"
-        }
-      ],
-      "youtube_id": "sDalNOxpV9k",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@komukai_nanoka"
-        },
-        {
-          "label": "公式HP",
-          "url": "https://komukai-nanoka.studio.site"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/391&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "2月",
-      "call_category": "ドリーマー",
-      "accent_color": "#ee63ba"
-    },
-    {
-      "cast_id": 500,
-      "name": "春原なずな",
-      "name_reading": "Sunohara Nazuna",
-      "rank": "BRONZE",
-      "catch": "元気×かわいい！ゲームが好きな魔法使い見習い🐰",
-      "intro": "ゲームが好きなVTuber🌟\n魔法使い見習いの春原なずなです🐰\n\n普段はYouTubeでRPG中心のゲーム配信をしています🎮\n柔軟なオタクのため、おすすめされたゲームに触れることが多いです！",
-      "x_url": "https://x.com/SunoharaNazuna",
-      "portrait": "",
-      "portraits": [
-        "assets/500_KV01.webp",
-        "assets/500_KV02.webp"
-      ],
-      "icon": "assets/500_icon.webp",
-      "tags": [],
-      "specs": [],
-      "youtube_id": "3Aq71YccgiY",
-      "links": [
-        {
-          "label": "YouTube",
-          "url": "https://www.youtube.com/@NazunaSunohara"
-        },
-        {
-          "label": "公式HP",
-          "url": "https://nazuna-sunohara.v-star.jp"
-        }
-      ],
-      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/500&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
-      "birth_month": "2月",
-      "call_category": "",
-      "accent_color": "#6393ee"
+      "accent_color": "#ee9363"
     },
     {
       "cast_id": 400,
@@ -957,6 +577,153 @@ window.SHOWCASE = {
       "birth_month": "",
       "call_category": "ドリーマー",
       "accent_color": "#ee6377"
+    },
+    {
+      "cast_id": 565,
+      "name": "旅乃とき",
+      "name_reading": "Tabino Toki",
+      "rank": "BRONZE",
+      "catch": "疲れたの？まあ一息ついていってよ",
+      "intro": "初めまして、人と人との縁を繋ぐ旅人系VTuberの旅乃ときです！\n\n趣味は刀剣鑑賞と博物館巡り、TRPG(CoCメイン)です。\nアニメを観たり、ゲームしたりも好きなので、貴方のオススメを教えてくださいね！\nまた、色々相談にも乗れたりするので困った事があったり顔見知りには言えない……！と言った悩みも、ここで出しても大丈夫です。\n話を聞く事も、一緒に考える事も出来ます、安心してくださいね。",
+      "x_url": "https://x.com/tabino060571",
+      "portrait": "",
+      "portraits": [
+        "assets/565_KV01.webp"
+      ],
+      "icon": "assets/565_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "VbYJH9a7HqA",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@tabino_toki"
+        },
+        {
+          "label": "lit.link",
+          "url": "https://lit.link/tabinotoki06057"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/565&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "1月",
+      "call_category": "フレンドリー",
+      "accent_color": "#6378ee"
+    },
+    {
+      "cast_id": 533,
+      "name": "白猫にゃる",
+      "name_reading": "shiraneko nyaru",
+      "rank": "BRONZE",
+      "catch": "今日もお疲れ様〜。まったり雑談しよ〜",
+      "intro": "白猫にゃる(しらねこ )です🐈🤍\n\nまったり雑談したり、通話しながらゲームしてます✨️\n🩵好き:ゲーム全般、ツムツム、たまごっち、食べること、ちいかわ(うさぎ、くりまんじゅう推し)、ポムポムプリン、Ado、オーイシマサヨシ、福山雅治、加藤純一、はりーシ、お花\n🩵game:VALORANT.APEX.DbD.スプラトゥーン.マイクラ統合版.ディンカム.などなど。他にも沢山あります",
+      "x_url": "https://x.com/shiraneko_nyaru",
+      "portrait": "",
+      "portraits": [
+        "assets/533_KV01.webp"
+      ],
+      "icon": "assets/533_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UCuRJLGtu1inmeNcUlTC5hsg"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/533&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "10月",
+      "call_category": "ドリーマー",
+      "accent_color": ""
+    },
+    {
+      "cast_id": 456,
+      "name": "目黒れる",
+      "name_reading": "Meguro Reru",
+      "rank": "BRONZE",
+      "catch": "あなたの隣のやべーやつ",
+      "intro": "はじめまして！目黒れるです！車バイクが好きです！よろしくね！",
+      "x_url": "https://x.com/MEGURO_729",
+      "portrait": "",
+      "portraits": [
+        "assets/456_KV01.webp"
+      ],
+      "icon": "assets/456_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "note",
+          "url": "https://note.com/reru_meguro729/n/n11fc101bcca2?sub_rt=share_pw"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/456&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "12月",
+      "call_category": "フレンドリー",
+      "accent_color": ""
+    },
+    {
+      "cast_id": 616,
+      "name": "微々",
+      "name_reading": "vivi",
+      "rank": "BRONZE",
+      "catch": "今日の終わりに、優しさに包まれてみませんか",
+      "intro": "今日あった出来事、最近気になる人のこと、愚痴でも何でもまるっと受けとめます。\nほっと落ち着きたいあなたへ、優しい時間をお届けします！",
+      "x_url": "https://x.com/bibikoooooooooo",
+      "portrait": "",
+      "portraits": [
+        "assets/616_KV02.webp",
+        "assets/616_KV01.webp"
+      ],
+      "icon": "assets/616_icon.webp",
+      "tags": [],
+      "specs": [],
+      "youtube_id": "",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@bibikoooooooooo"
+        },
+        {
+          "label": "プロフィール",
+          "url": "https://piku.page/@vivi"
+        }
+      ],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/616&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "5月",
+      "call_category": "フレンドリー",
+      "accent_color": "#638eee"
+    },
+    {
+      "cast_id": 416,
+      "name": "にこ",
+      "name_reading": "ニコ",
+      "rank": "BRONZE",
+      "catch": "なまえはにこ。会えばわかる、にこにこの理由。",
+      "intro": "フレンドリータイプのキャスト。19時から21時ごろの、一日がひと段落する時間帯に待機しています。\nごはん後のひとときに気軽にどうぞ。",
+      "x_url": "",
+      "portrait": "",
+      "portraits": [
+        "assets/416_KV01.webp"
+      ],
+      "icon": "assets/416_icon.webp",
+      "tags": [
+        "雑談",
+        "はじめてさん歓迎"
+      ],
+      "specs": [
+        {
+          "label": "活動時間帯",
+          "value": "夜 19:00〜21:00 中心"
+        }
+      ],
+      "youtube_id": "",
+      "links": [],
+      "profile_url": "https://back-stage.onelink.me/7z4p?pid=backstage_cast&deep_link_value=https://back-stage.app/casts/416&af_dp=jp.vic-inc.app.back-stage://&af_force_deeplink=true",
+      "birth_month": "2月",
+      "call_category": "フレンドリー",
+      "accent_color": "#eedd63"
     }
   ]
 };
