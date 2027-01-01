@@ -731,7 +731,7 @@ window.SHOWCASE = {
       "name": "やっこ",
       "name_reading": "yakko",
       "rank": "BRONZE",
-      "catch": "あなたを笑顔にしたいわんぱく元気印🥟",
+      "catch": "あなたを笑顔したいわんぱく元気印🥟",
       "intro": "はじめまして☺︎\nあなたを元気にする大ゲラ音量注意⚠️にくまん🥟📛やっこです∩^ω^∩\nホラーミステリー映画漫画ゲームアニメなんでもござれ🙌一緒に楽しい時間を過ごしましょう🎶",
       "x_url": "https://x.com/nikumanplpl",
       "portrait": "",
